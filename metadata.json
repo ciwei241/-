@@ -1,0 +1,7 @@
+{
+  "name": "MomentHunter - 他人照片中的我",
+  "description": "一个互助照片收集平台。发布悬赏，让世界各地的陌生人帮你找到无意中拍到的你的身影。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
